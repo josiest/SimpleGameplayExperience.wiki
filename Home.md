@@ -38,12 +38,6 @@ You could directly inherit from the classes the plugin provides. Or if you
 prefer a more composition-oriented approach, you can add the relevant components
 to the relevant classes.
 
-### Game Mode
-
-Most of the logic for how the Gameplay Experience works is set up with a custom
-game mode. In particular it uses an actor component called
-`SimpleExperienceGameplayModeComponent` to make some critical decisions.
-
 ### Game State
 The game state should be responsible for caching the Experience Data that's
 used to set up the game. The `USimpleExperienceGameStateComponent` is a fairly
@@ -54,6 +48,12 @@ The player state should be responsible for caching the Pawn Data that's used
 to set up the player pawn. The `USimpleExperiencePlayerStateComponent` manages
 this logic entirely by using `InitializeComponent` to query the game state for
 the cached current Experience.
+
+### Game Mode
+
+Most of the logic for how the Gameplay Experience works is set up with a custom
+game mode. In particular it uses an actor component called
+`SimpleExperienceGameplayModeComponent` to make some critical decisions.
 
 #### Choose Experience
 `ChooseExperience` is an extendable method that determines the experience to
