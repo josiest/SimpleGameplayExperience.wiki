@@ -5,7 +5,7 @@ your game. This documentation is in its early stages, and I plan to add
 subpages that go into more depth on how to customize each of the extension
 points of the plugin.
 
-## Basic Data Types and Extension Points
+## Basic Data Types
 
 ### Pawn Data
 
@@ -32,7 +32,7 @@ it seems like the gameplay experience was used to set up systems with complex
 dependencies that were managed in a less-than-ideal fashion. I want to avoid
 this and I'm still planning out the design.
 
-## Extending the Gameplay Experience plugin
+## Extending the plugin
 
 The Simple Gameplay Experience plugin comes with everything already set up to
 make things easy to use. However, this is at the expense of over-generalizing
